@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+:root {
+  --warm-bg: #fff8f0;
+  --warm-surface: #fffbf7;
+  --warm-text: #6b4423;
+  --warm-muted: #9a8b7a;
+}
+
+body {
+  background: var(--warm-surface);
+  color: #4a3f35;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

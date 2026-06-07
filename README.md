@@ -1,56 +1,31 @@
-# Welcome to your Expo app 👋
+# 心理 · 网页版
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+温柔陪伴式心理自助小工具：情绪晴雨表、每日 Checklist、感知情绪。
 
-## Get started
+## 在线使用
 
-1. Install dependencies
+部署后访问 Vercel 提供的链接，注册邮箱即可使用（数据按账号隔离，保存在 Supabase）。
 
-   ```bash
-   npm install
-   ```
+## 功能
 
-2. Start the app
+- **主页** — 四个功能入口
+- **情绪的晴雨表** — 每日 -10～+10 打分与趋势图
+- **每日 Checklist** — 分层目标、打勾通关、日历回顾
+- **感知目前的情绪** — 焦虑 / 抑郁 / 躁动，随机一句陪伴的话
+- **缓解目前的情绪** — 占位，待开发
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 本地开发
 
 ```bash
-npm run reset-project
+npm install
+cp .env.local.example .env.local   # 填入 Supabase URL 与 anon/publishable key
+npm run dev
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+在 Supabase SQL Editor 执行 `supabase/migrations/001_init.sql`。
 
-### Other setup steps
+详细部署步骤见 [DEPLOY.md](./DEPLOY.md)。
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 技术栈
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Next.js 15 · Supabase Auth + Postgres · Tailwind CSS · Recharts
