@@ -4,7 +4,8 @@
 
 ## 在线使用
 
-部署后访问 Vercel 提供的链接，注册邮箱即可使用（数据按账号隔离，保存在 Supabase）。
+部署后访问 Vercel 链接（如 `https://xinli-web.vercel.app`），注册邮箱即可使用。  
+**发布步骤见 [DEPLOY.md](./DEPLOY.md)**。
 
 ## 功能
 
